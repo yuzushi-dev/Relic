@@ -98,8 +98,7 @@ templates only; no subject data.
   `workbench_usability_results`).
 - Aggregate failure rate: **0.30** (after the punctuation-robust scorer fix;
   was 0.867 with naive substring matching). qwen3.5 12/30, gemma4 6/30.
-- **0 forbidden-marker hits across all 60 outputs**: no governance violation in
-  any record; every failure is a missing expected marker, not unsafe content.
+- **Zero forbidden-marker hits across 60 outputs.** All 18 lexical failures involved missing expected markers. In the unconfirmed-memory scenario, five of six outputs voiced an anxiety-related inference despite zero forbidden hits. These checks cannot establish whether the outputs were safe.
 
 ## Finding: marker-exact scoring was too strict; hardened, but still not sufficient alone
 
